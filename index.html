@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar Joseph</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <header>
+        <h1 id="site-title">Bar Joseph</h1>
+        <div id="language-selector">
+            <select id="language-dropdown">
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="de">Deutsch</option>
+                <option value="fr">Français</option>
+                <option value="sl">Slovenščina</option>
+            </select>
+        </div>
+    </header>
+    <main>
+        <section id="food-section">
+            <button class="card" onclick="location.href='food.html'">
+                <h2 id="food-title">Cibo</h2>
+            </button>
+        </section>
+        <section id="drinks-section">
+            <button class="card" onclick="location.href='drinks.html'">
+                <h2 id="drinks-title">Bevande</h2>
+            </button>
+        </section>
+        <section id="reviews-section">
+            <button class="card" onclick="location.href='reviews.html'">
+                <h2 id="reviews-title">Recensioni</h2>
+            </button>
+        </section>
+    </main>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/lang-switcher.js"></script>
+</body>
+</html>

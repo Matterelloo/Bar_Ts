@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recensioni - Bar QR Website</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <header>
+        <h1 id="site-title">Recensioni del Bar</h1>
+        <div id="language-selector">
+            <select id="language-dropdown">
+                <option value="it">Italiano</option>
+                <option value="en">English</option>
+                <option value="de">Deutsch</option>
+                <option value="fr">Français</option>
+                <option value="sl">Slovenščina</option>
+            </select>
+        </div>
+    </header>
+    <main>
+        <section id="internal-reviews">
+            <h2 id="internal-reviews-title">Lascia una Recensione</h2>
+            <form id="review-form">
+                <label for="review-comment" id="review-comment-label">Commento:</label>
+                <textarea id="review-comment" required></textarea>
+                
+                <label for="review-rating" id="review-rating-label">Valutazione:</label>
+                <select id="review-rating" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+                
+                <button type="submit">Invia</button>
+            </form>
+        </section>
+        <section id="external-reviews">
+            <h2 id="external-reviews-title">Recensioni Esterne</h2>
+            <div class="external-links">
+                <a href="https://www.google.com/maps/place/YourBar" target="_blank" id="google-reviews-link">Google Reviews</a>
+                <a href="https://www.tripadvisor.com/YourBar" target="_blank" id="tripadvisor-link">TripAdvisor</a>
+                <!-- Add more external review links as needed -->
+            </div>
+        </section>
+    </main>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/lang-switcher.js"></script>
+    <script src="assets/js/reviews.js"></script>
+</body>
+</html>

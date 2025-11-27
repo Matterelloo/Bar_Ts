@@ -1,0 +1,86 @@
+{
+    "siteTitle": "Bienvenue dans notre bar",
+    "food": {
+        "title": "Nourriture",
+        "lunch": {
+            "title": "Déjeuner",
+            "items": [
+                "Pasta al pomodoro",
+                "Pizza Margherita",
+                "Risotto ai funghi",
+                "Tagliere di salumi",
+                "Bruschetta al pomodoro",
+                "Insalata caprese",
+                "Panini assortiti",
+                "Frittata di verdure",
+                "Arancini di riso",
+                "Gnocchi al pesto"
+            ]
+        },
+        "aperitivo": {
+            "title": "Aperitivo",
+            "items": [
+                "Cicchetti",
+                "Olive ascolane",
+                "Patatine fritte",
+                "Bruschette miste",
+                "Tagliere di formaggi",
+                "Carpaccio di manzo",
+                "Frittelle di zucchine",
+                "Mini hamburger",
+                "Spiedini di pollo",
+                "Tartine variate"
+            ]
+        }
+    },
+    "drinks": {
+        "title": "Boissons",
+        "alcoholic": {
+            "title": "Boissons alcoolisées",
+            "items": [
+                "Vino rosso",
+                "Vino bianco",
+                "Birra artigianale",
+                "Cocktail Mojito",
+                "Spritz",
+                "Negroni",
+                "Gin Tonic",
+                "Vodka Lemonade",
+                "Whiskey Sour",
+                "Bellini"
+            ]
+        },
+        "nonAlcoholic": {
+            "title": "Boissons non alcoolisées",
+            "items": [
+                "Acqua minerale",
+                "Soda",
+                "Succo d'arancia",
+                "Succo di pomodoro",
+                "Tè freddo",
+                "Caffè",
+                "Latte macchiato",
+                "Frullato di frutta",
+                "Limonata",
+                "Coca-Cola"
+            ]
+        }
+    },
+    "reviews": {
+        "title": "Avis",
+        "internalReview": {
+            "title": "Laissez un commentaire",
+            "nameLabel": "Votre nom",
+            "commentLabel": "Votre commentaire",
+            "ratingLabel": "Votre note",
+            "submitButton": "Soumettre"
+        },
+        "externalLinks": {
+            "googleReviews": "Voir sur Google Reviews",
+            "tripAdvisor": "Voir sur TripAdvisor"
+        }
+    },
+    "languageSelector": {
+        "label": "Choisissez votre langue"
+    }
+}

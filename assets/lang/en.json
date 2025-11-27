@@ -1,0 +1,76 @@
+{
+    "siteTitle": "Welcome to Our Bar",
+    "foodTitle": "Food",
+    "drinksTitle": "Drinks",
+    "reviewsTitle": "Reviews",
+    "lunchCategory": "Lunch",
+    "aperitivoCategory": "Aperitivo",
+    "alcoholicDrinksCategory": "Alcoholic Drinks",
+    "nonAlcoholicDrinksCategory": "Non-Alcoholic Drinks",
+    "foodItems": {
+        "lunch": [
+            "Pasta al Pomodoro",
+            "Pizza Margherita",
+            "Risotto ai Funghi",
+            "Tagliere di Salumi",
+            "Insalata Caprese",
+            "Panino con Porchetta",
+            "Frittata di Verdure",
+            "Bruschetta al Pomodoro",
+            "Gnocchi al Pesto",
+            "Arancini di Riso"
+        ],
+        "aperitivo": [
+            "Tagliere di Formaggi",
+            "Olive Ascolane",
+            "Crostini Misti",
+            "Patatine Fritte",
+            "Bruschette Miste",
+            "Frittelle di Zucchine",
+            "Carpaccio di Manzo",
+            "Polpette di Carne",
+            "Pizzette",
+            "Tartine Miste"
+        ]
+    },
+    "drinkItems": {
+        "alcoholic": [
+            "Negroni",
+            "Aperol Spritz",
+            "Mojito",
+            "Gin Tonic",
+            "Bellini",
+            "Whiskey Sour",
+            "Vodka Martini",
+            "Sangria",
+            "Campari Soda",
+            "Prosecco"
+        ],
+        "nonAlcoholic": [
+            "Coca-Cola",
+            "Fanta",
+            "Sprite",
+            "Acqua Frizzante",
+            "Succo d'Arancia",
+            "Succo di Mela",
+            "Tè Freddo",
+            "Limonata",
+            "Caffè",
+            "Latte Macchiato"
+        ]
+    },
+    "internalReviews": {
+        "formTitle": "Leave a Review",
+        "nameLabel": "Your Name",
+        "commentLabel": "Your Comment",
+        "ratingLabel": "Your Rating",
+        "submitButton": "Submit"
+    },
+    "externalLinks": {
+        "googleReviews": "Google Reviews",
+        "tripAdvisor": "TripAdvisor"
+    },
+    "languageSelector": {
+        "selectLabel": "Select Language"
+    }
+}

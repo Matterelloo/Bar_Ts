@@ -1,0 +1,86 @@
+{
+    "siteTitle": "Benvenuti al nostro Bar",
+    "food": {
+        "title": "Cibo",
+        "lunch": {
+            "title": "Pranzo",
+            "items": [
+                "Tagliere",
+                "Pasta al Pomodoro",
+                "Insalata Caprese",
+                "Panino con Prosciutto",
+                "Risotto ai Funghi",
+                "Pizza Margherita",
+                "Bruschetta",
+                "Frittata di Verdure",
+                "Gnocchi al Pesto",
+                "Torta Salata"
+            ]
+        },
+        "aperitivo": {
+            "title": "Aperitivo",
+            "items": [
+                "Olive Ascolane",
+                "Crostini Misti",
+                "Patatine Fritte",
+                "Nachos con Salsa",
+                "Arancini",
+                "Mini Hamburger",
+                "Frittelle di Zucchine",
+                "Formaggi Misti",
+                "Salumi Misti",
+                "Tartine"
+            ]
+        }
+    },
+    "drinks": {
+        "title": "Bevande",
+        "alcoholic": {
+            "title": "Bevande Alcoliche",
+            "items": [
+                "Birra",
+                "Vino Rosso",
+                "Vino Bianco",
+                "Spritz",
+                "Negroni",
+                "Mojito",
+                "Gin Tonic",
+                "Bellini",
+                "Vodka Lemon",
+                "Whiskey Sour"
+            ]
+        },
+        "nonAlcoholic": {
+            "title": "Bevande Analcoliche",
+            "items": [
+                "Acqua Naturale",
+                "Acqua Frizzante",
+                "Bibita Limonata",
+                "Succo d'Arancia",
+                "Succo di Mela",
+                "Tè Freddo",
+                "Coca-Cola",
+                "Fanta",
+                "Sprite",
+                "Latte"
+            ]
+        }
+    },
+    "reviews": {
+        "title": "Recensioni",
+        "internalReviews": {
+            "title": "Lascia una Recensione",
+            "nameLabel": "Nome",
+            "commentLabel": "Commento",
+            "ratingLabel": "Valutazione",
+            "submitButton": "Invia"
+        },
+        "externalLinks": {
+            "googleReviews": "Recensioni su Google",
+            "tripAdvisor": "Recensioni su TripAdvisor"
+        }
+    },
+    "languageSelector": {
+        "label": "Seleziona Lingua"
+    }
+}
